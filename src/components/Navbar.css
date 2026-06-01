@@ -105,3 +105,22 @@ li:hover {
 .but:active {
   transform: scale(0.97);
 }
+@media (max-width: 768px) {
+
+  nav {
+    padding: 15px 20px;
+  }
+
+  ul {
+    gap: 10px;
+  }
+
+  .but {
+    padding: 6px 10px;
+    font-size: 0.85rem;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+}

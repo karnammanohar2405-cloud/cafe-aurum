@@ -70,3 +70,37 @@
 
   font-weight: 600;
 }
+@media (max-width: 768px) {
+
+  .about {
+    flex-direction: column;
+
+    padding: 100px 20px;
+
+    text-align: center;
+
+    gap: 30px;
+  }
+
+  .about-content {
+    order: 1;
+  }
+
+  .about-image {
+    order: 2;
+
+    width: 100%;
+  }
+
+  .about-image img {
+    width: 95%;
+
+    margin: 0 auto;
+
+    border-radius: 20px;
+  }
+
+  .stats {
+    justify-content: center;
+  }
+}
