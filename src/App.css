@@ -1,0 +1,75 @@
+/* Smooth scrolling */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Global reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+
+body {
+  background: #0f0f0f;
+  color: white;
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Main app wrapper */
+
+.app {
+  min-height: 100vh;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  background-attachment: fixed;
+
+  position: relative;
+}
+
+/* Dark overlay */
+
+.app::before {
+  content: "";
+
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.55);
+
+  z-index: -1;
+}
+
+/* General section spacing */
+
+section {
+  padding: 120px 80px;
+}
+
+/* Links */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Images */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Lists */
+
+ul {
+  list-style: none;
+}
