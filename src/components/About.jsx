@@ -15,12 +15,14 @@ function About() {
         ease: "easeOut",
       }}
     >
+      <h2 className="mobile-title">Our Story</h2>
+
       <div className="about-image">
         <img src={aboutImg} alt="Cafe Aurum" />
       </div>
 
       <div className="about-content">
-        <h2>Our Story</h2>
+        <h2 className="desktop-title">Our Story</h2>
 
         <p>
           At Café Aurum, coffee is more than a beverage—it is an
