@@ -1,0 +1,55 @@
+.menu {
+  padding: 80px 10%;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.menu h2 {
+  margin-bottom: 40px;
+  color: #D4AF37;
+  font-size: 2.5rem;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.menu-card {
+  background: transparent;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgb(6, 0, 0);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.menu-card:hover {
+  transform: translateY(-12px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(212, 175, 55, 0.4);
+}
+.menu-card:hover {
+  transform: translateY(-8px);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.menu-card h3 {
+  margin: 15px 0 8px;
+  color: #D4AF37;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.menu-card p {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #D4AF37;
+}
