@@ -1,4 +1,4 @@
-
+import Menu from "./components/Menu";
 import "./App.css";
 import { motion } from "framer-motion";
 import About from "./components/About";
@@ -16,6 +16,7 @@ function App() {
       <Navbar />
       <Hero />
       <About />
+      <Menu />
     </div>
   );
 }

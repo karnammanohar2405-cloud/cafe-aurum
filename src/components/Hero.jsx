@@ -11,7 +11,7 @@ function Hero() {
       <div className="hero-content">
         <h1>Crafted Coffee. Timeless Experiences.</h1>
         <p>Discover handcrafted coffee and luxury ambience.</p>
-       <br></br> <br></br><button className="gold-btn">Explore Menu</button>
+       <br></br> <br></br><a href="#menu" className="gold-btn">Explore Menu</a>
       </div>
     </section>
   );
